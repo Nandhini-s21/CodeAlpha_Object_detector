@@ -1,0 +1,7 @@
+# Object Detection & Tracking - Requirements
+# All FREE & open-source — no paid APIs!
+
+ultralytics       # YOLOv8 (auto-downloads model weights)
+opencv-python     # Webcam & video processing
+numpy             # Numerical operations
+scipy             # Hungarian algorithm for SORT matching
